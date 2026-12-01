@@ -2,6 +2,8 @@
 
 A morning overview of service reliability, traffic, and spend. Built with Codex using Next.js, TypeScript, and Recharts, from the supplied October 2026 assessment dataset.
 
+**[Live dashboard](https://safeai-operations-dashboard.vercel.app)** · [GitHub repository](https://github.com/kushagra0304/safeai-operations-dashboard)
+
 ## Run
 
 Use **Node.js 22.12+ or 24+** and npm (verified locally with Node 24.19.0).
@@ -79,4 +81,4 @@ This is a static assessment dataset, not a live monitoring system. The API compu
 
 The first thing I would change is to obtain **authoritative service identifiers and data provenance**. The uppercase-record exclusion is a manual choice. A real pipeline should distinguish corrections, duplicate deliveries, and additional usage explicitly rather than infer their meaning from names and values.
 
-Before publication, include only this project: source, tests, README, original dataset, and dependency lockfile. Build output, test captures, dependencies, and environment files are ignored. No credentials or employer code are required.
+The public repository includes this project's source, tests, README, original dataset, and dependency lockfile. Build output, test captures, dependencies, Vercel local settings, and environment files are ignored. No credentials or employer code are required.
